@@ -67,6 +67,7 @@ CPU_TEST_CORE_ALLOWLIST = frozenset([
     "test_floordiv",
     "test_for_iv",
     "test_full",
+    "test_gather",
     "test_generic_reduction",
     "test_histogram",
     "test_histogram_compare_mask",
